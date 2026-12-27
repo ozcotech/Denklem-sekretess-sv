@@ -1,97 +1,91 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-    <meta charset="UTF-8">
-    <title>Denklem – Sekretesspolicy</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sekretesspolicy för Denklem-applikationen för beräkning av medlingsavgifter.">
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 24px;
-            background-color: #ffffff;
-            color: #1d1d1f;
-        }
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        h1 {
-            font-size: 28px;
-            margin-bottom: 8px;
-        }
-        .updated {
-            font-size: 14px;
-            color: #6e6e73;
-            margin-bottom: 24px;
-        }
-        h2 {
-            font-size: 18px;
-            margin-top: 32px;
-        }
-        p {
-            margin-top: 8px;
-        }
-        footer {
-            margin-top: 48px;
-            font-size: 14px;
-            color: #6e6e73;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Denklem – Integritetspolicy</title>
+  <meta name="description" content="Appen Denklem och denklem.org samlar inte in några personuppgifter. Allt beräknas på din enhet.">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="canonical" href="https://ozcotech.github.io/Denklem-sekretess-sv/">
+  <link rel="alternate" hreflang="tr" href="https://ozcotech.github.io/denklem-privacy/">
+  <link rel="alternate" hreflang="en" href="https://ozcotech.github.io/Denklem-privacy-en/">
+  <link rel="alternate" hreflang="sv" href="https://ozcotech.github.io/Denklem-sekretess-sv/">
+  <style>
+    /* The look of denklem.org: navy is read, thin lines, no cards. Light and dark follow the device. */
+    :root { color-scheme: light dark; --page: #ffffff; --navy: #12355b; --read: #2c4258; --line: #d9dfe5; }
+    @media (prefers-color-scheme: dark) { :root { --page: #0f141c; --navy: #ffffff; --read: #c3cbd8; --line: #333a45; } }
+    * { box-sizing: border-box; margin: 0; }
+    body { padding: 1.4rem max(1.25rem, calc(50vw - 30rem)) 2.5rem; background: var(--page); color: var(--read); font: 1rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+    a { color: var(--navy); font-weight: 600; text-underline-offset: 0.25em; text-decoration-thickness: 1px; }
+    a:focus-visible { outline: 3px solid #1d56a0; outline-offset: 3px; border-radius: 6px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 2rem; }
+    .app { display: flex; align-items: center; gap: 0.7rem; font-size: 1.2rem; font-weight: 700; text-decoration: none; }
+    .app img { border-radius: 10px; }
+    nav { display: flex; gap: 1.3rem; }
+    nav a { padding: 0.6rem 0; }
+    nav [aria-current] { text-decoration: none; opacity: 0.75; }
+    h1 { margin-top: 2.6rem; font-size: clamp(2.1rem, 1.5rem + 2.4vw, 3rem); font-weight: 750; line-height: 1.1; letter-spacing: -0.03em; color: var(--navy); }
+    .intro { margin-top: 0.8rem; max-width: 42rem; font-size: 1.2rem; line-height: 1.5; }
+    .date { margin: 1rem 0 2.4rem; max-width: 42rem; font-size: 0.95rem; }
+    section { padding: 1.5rem 0; border-top: 1px solid var(--line); }
+    h2 { font-size: 1.15rem; font-weight: 650; line-height: 1.35; color: var(--navy); }
+    section p { margin-top: 0.4rem; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.6rem 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: 0.95rem; }
+    @media (min-width: 800px) {
+      section { display: grid; grid-template-columns: 16rem minmax(0, 1fr); gap: 2rem; }
+      section p { margin-top: 0; }
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Denklem – Sekretesspolicy</h1>
-        <div class="updated">Senast uppdaterad: februari 2026</div>
-
-        <p>
-            Vi respekterar integriteten för användare av Denklem-applikationen (“Appen”) och webbplatsen denklem.org (“Webbplatsen”)
-            och är engagerade i de principer som anges nedan.
-        </p>
-
-        <h2>1. Ingen insamling av personuppgifter</h2>
-        <p>
-            Appen och Webbplatsen samlar inte in, lagrar, behandlar eller delar några personuppgifter.
-            Ingen information såsom namn, e-postadresser, IP-adresser, enhetsidentifierare eller användningsdata samlas in.
-        </p>
-
-        <h2>2. Behandling på enheten</h2>
-        <p>
-            Alla beräkningar av medlingsavgifter utförs helt och hållet på användarens enhet.
-            Ingen data som matas in i Appen och inga beräkningsresultat överförs, lagras externt
-            eller delas med någon server eller tredje part.
-        </p>
-
-        <h2>3. Offlineanvändning</h2>
-        <p>
-            Appen fungerar helt offline och kräver ingen internetanslutning.
-            Ingen dataöverföring sker i bakgrunden.
-        </p>
-
-        <h2>4. Datasäkerhet</h2>
-        <p>
-            Eftersom inga personuppgifter eller användningsdata samlas in, lagras eller överförs,
-            finns det ingen risk för obehörig åtkomst till användarinformation via Appen.
-        </p>
-
-        <h2>5. Tredjepartstjänster</h2>
-        <p>
-            Appen använder inga analysverktyg från tredje part, reklamtjänster,
-            spårningstekniker eller externa SDK:er.
-        </p>
-
-        <h2>6. Kontakt</h2>
-        <p>
-            För frågor om denna sekretesspolicy kan du kontakta oss på:
-            <br>
-            <strong>E-post:</strong> <a href="mailto:info@denklem.org">info@denklem.org</a>
-        </p>
-
-        <footer>
-            © 2026 Denklem. Alla rättigheter förbehållna.
-        </footer>
-    </div>
+  <header>
+    <a class="app" href="https://denklem.org/en/"><img src="icon.png" width="42" height="42" alt="">Denklem</a>
+    <nav aria-label="Språk">
+      <a href="https://ozcotech.github.io/denklem-privacy/" lang="tr" hreflang="tr">Türkçe</a>
+      <a href="https://ozcotech.github.io/Denklem-privacy-en/" lang="en" hreflang="en">English</a>
+      <a href="https://ozcotech.github.io/Denklem-sekretess-sv/" lang="sv" hreflang="sv" aria-current="page">Svenska</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Integritetspolicy</h1>
+    <p class="intro">Vi samlar inte in några uppgifter. Allt beräknas på din enhet, och beloppen du anger skickas ingenstans.</p>
+    <p class="date">Den här policyn gäller appen Denklem och denklem.org. Senast uppdaterad: december 2026.</p>
+    <section>
+      <h2>Personuppgifter</h2>
+      <p>Appen och webbplatsen samlar inte in eller lagrar personuppgifter och delar dem inte med tredje part. Det finns inga konton, ingen reklam, inga analysverktyg och inga kakor.</p>
+    </section>
+    <section>
+      <h2>Beräkningar</h2>
+      <p>Appen gör alla beräkningar på din iPhone, utan internetanslutning. Telefonen på webbplatsen räknar i din webbläsare. Beloppen du anger och resultaten sparas inte och når inte oss.</p>
+    </section>
+    <section>
+      <h2>Inställningar på din enhet</h2>
+      <p>Appen sparar bara dina egna inställningar på din enhet: språk, ljust eller mörkt utseende, animationsinställningen och om du har sett introduktionen. Webbplatsen sparar bara ditt val av ljust eller mörkt utseende i din webbläsare.</p>
+    </section>
+    <section>
+      <h2>Dela-knappen</h2>
+      <p>Om du trycker på dela-knappen på en resultatskärm lämnar appen resultatet som en textfil till delningsmenyn på din iPhone. Du väljer vem som får det. Om du inte delar resultatet lämnar det aldrig din enhet.</p>
+    </section>
+    <section>
+      <h2>Om du skriver till oss</h2>
+      <p>Om du skickar e-post till oss får vi din adress och ditt meddelande. Vi använder dem bara för att svara dig.</p>
+    </section>
+    <section>
+      <h2>Webbplatsens server</h2>
+      <p>Webbplatsen och den här sidan publiceras via GitHub Pages. Av säkerhetsskäl registrerar GitHub besökarnas IP-adresser; vi får inte del av dessa uppgifter.</p>
+    </section>
+    <section>
+      <h2>Länkar till andra webbplatser</h2>
+      <p>Om du trycker på en länk, till exempel till Turkiets officiella tidning (Resmi Gazete) eller App Store, öppnas den webbplatsen och dess egna integritetsregler gäller.</p>
+    </section>
+    <section>
+      <h2>Kontakt</h2>
+      <p>Har du en fråga om integritet kan du skriva till: <a href="mailto:info@denklem.org">info@denklem.org</a></p>
+    </section>
+  </main>
+  <footer>
+    <a href="https://denklem.org/en/">Till denklem.org</a>
+    <span>© 2026 Denklem. Alla rättigheter förbehållna.</span>
+  </footer>
 </body>
 </html>
